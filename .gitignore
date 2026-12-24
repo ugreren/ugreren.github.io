@@ -1,0 +1,19 @@
+# This repository is intentionally limited to public website deliverables.
+*
+!.gitignore
+!.nojekyll
+!README.md
+!app-ads.txt
+!index.html
+!public-assets/
+!public-assets/**
+!games/
+!games/**
+!privacy/
+!privacy/**
+!terms/
+!terms/**
+!account-deletion/
+!account-deletion/**
+!contact/
+!contact/**
